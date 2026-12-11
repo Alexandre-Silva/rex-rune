@@ -494,7 +494,7 @@ picker does not load every installed font. The catalog of installed families
 of its own; without fontconfig on Linux the bundled families remain available.
 Monospaced excludes proportional and mixed-spacing families; installed dual-width
 CJK families count as fixed-pitch. **Font style** chooses the face of ordinary
-text. **Advanced font settings** has line height (−20% to +100%), character
+text. **Advanced font settings** has line height (−40% to +100%), character
 spacing (−3 to +12 points, or −30% to +100%), program bold/italic rendering, and an
 ordered fallback list with Add, Move up/down and Remove. The new subpage
 participates in Settings search and Back/Forward history. Family changes take

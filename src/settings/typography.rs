@@ -116,7 +116,7 @@ impl SpacingUnit {
 }
 
 /// The least and the most a row's height may be adjusted, in percent, and one step.
-pub const LINE_HEIGHT: (i16, i16, i16) = (-20, 100, 5);
+pub const LINE_HEIGHT: (i16, i16, i16) = (-40, 100, 5);
 
 /// The typography settings of Settings → Terminal and its Advanced font settings page.
 #[derive(Clone, Debug, Default, PartialEq, Eq, Hash, Serialize, Deserialize)]
@@ -267,7 +267,7 @@ mod tests {
         for _ in 0..40 {
             font.step_line_height(-1);
         }
-        assert_eq!(font.line_height, -20);
+        assert_eq!(font.line_height, -40);
 
         font.step_spacing(1);
         font.step_spacing(1);

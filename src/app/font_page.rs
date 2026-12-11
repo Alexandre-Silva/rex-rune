@@ -5,18 +5,18 @@
 use super::{
     panel::Intent,
     settings_kit::{
-        ChipTone, button, card, footnote, on_return, page, row_frame, section, select_row, setting,
-        state_chip, stepper, words,
+        button, card, footnote, on_return, page, row_frame, section, select_row, setting,
+        state_chip, stepper, words, ChipTone,
     },
     settings_nav::SubPage,
     term::{self, Metrics},
-    terminal_page::{Inks, preview, typography_sample},
+    terminal_page::{preview, typography_sample, Inks},
     theme::*,
     widgets::Pill,
     workspace::Workspace,
 };
 use rex_rune::settings::typography::{BoldItalic, SpacingUnit, Typography};
-use rune::{El, Tx, row, text};
+use rune::{row, text, El, Tx};
 use rune_kit::{IconButton, Switch};
 
 /// A number with its sign, as an adjustment reads: `+20`, `0`, `−3` (a real minus sign).
@@ -81,7 +81,7 @@ fn metrics_card(s: &Workspace, inks: &Inks) -> El {
         ),
         setting(
             "Line height",
-            "Added to the height of every row, from \u{2212}20% to +100%.",
+            "Added to the height of every row, from \u{2212}40% to +100%.",
             stepper(
                 "line-height",
                 format!("{}%", signed(font.line_height())),
